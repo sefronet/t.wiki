@@ -15,8 +15,7 @@ SEFRONET یک پروژه با هدف ارائه خدمات و امکانات آ�
 - امکان ارسال فایل از طریق واتساپ
 
 ## راه‌های ارتباطی
-- اینستاگرام: [[@sefronet](https://instagram.com/sefronet)](https://instagram.com/sefronet)
-- شماره تماس: 0900 404 4787
+- اینستاگرام: [[@sefronet](https://instagram.com/sefronet)](https://instagram.com/sefronet
 - پشتیبانی: 0921 696 7852
 
 ## نشانی
